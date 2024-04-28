@@ -1,11 +1,11 @@
 To add new domain konsti.example.com:
 
-1. Add new domain to Konsti Kubernetes configs
+- Add new domain to Konsti Kubernetes configs
   - https://github.com/con2/konsti/blob/main/kubernetes/production.vars.yaml
-2. Add Kompassi OAuth Redirect to new domain
+- Add Kompassi OAuth Redirect to new domain
   - Kompassi admin UI -> Django OAuth Toolkit -> Applications -> Redirect uris
   ```
   https://konsti.example.com/auth/kompassi/callback
   ```
-3. Add new domain to Kompassi allowed CSP domains
+- Add new domain to Kompassi allowed CSP domains
   - https://github.com/con2/kompassi/commit/ca2708d3f6b43139eb39b0e4ee37032704db9239

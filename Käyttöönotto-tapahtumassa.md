@@ -1,0 +1,9 @@
+* Kompassi-export, kun ohjelmahaku aukeaa (tarvittavat tiedot olemassa)
+* Etätapahtuma vai livetapahtuma?
+* Algoritmi vai suora ilmoittautuminen? Eri ohjelmatyypit voivat käyttää eri tapaa.
+* Jos algoritmi
+  * Onko tarpeeksi pelejä riittävän tiheällä aloitusaikataululla? Pelejä pitää olla vähintään kolme jokaisessa slotissa.
+  * Pelien tulee alkaa tasatunnein, niin ilmoittautuminen voi tapahtua yhdessä syklissä
+* Tapahtumapaikalla riittävästi tietokoneita, mitä kävijät voivat käyttää ilmoittautumiseen.
+* Rekisteröintikoodien jakaminen
+* Tiskiläisten koulutukset

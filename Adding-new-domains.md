@@ -9,3 +9,5 @@ To add new domain konsti.example.com:
     ```
 - Add new domain to Kompassi allowed CSP domains
   - https://github.com/con2/kompassi/commit/ca2708d3f6b43139eb39b0e4ee37032704db9239
+- Consider removing the domain after it's not required anymore
+  - https://github.com/con2/konsti/pull/881

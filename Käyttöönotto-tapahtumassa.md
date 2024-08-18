@@ -7,3 +7,5 @@
 * Tapahtumapaikalla riittävästi tietokoneita, mitä kävijät voivat käyttää ilmoittautumiseen.
 * Rekisteröintikoodien jakaminen
 * Tiskiläisten koulutukset
+* Mikä taho auttaa Konstin käytössä? Ropetiski, info?
+* Onko käytössä tiski-tietokoneita, mitä voi käyttää tapahtuman aikana, jos ei ole omaa laitetta?

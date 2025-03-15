@@ -10,5 +10,5 @@
 - Mikä taho auttaa Konstin käytössä? Ropetiski, info?
 - Onko käytössä tiski-tietokoneita, mitä voi käyttää tapahtuman aikana, jos ei ole omaa laitetta?
 - Keskustelkaa ohjelmanumeron perumisesta tapahtuman aikana, tähän on kaksi tapaa:
-  - 1) Perutaan ohjelmanumero Kompassista, jolloin se häviää Konstista ja ohjelmaoppaasta
-  - 2) Kirjoitetaan ohjelmanumeron kuvaukseen "PERUTTU", jolloin se näkyy edelleen Konstissa ja ohjelmaoppaassa. Tämän lisäksi, poistetaan Konsti-ilmoittautuminen Kompassin kautta.
+  - Perutaan ohjelmanumero Kompassista, jolloin se häviää Konstista ja ohjelmaoppaasta
+  - Kirjoitetaan ohjelmanumeron kuvaukseen "PERUTTU", jolloin se näkyy edelleen Konstissa ja ohjelmaoppaassa. Tämän lisäksi, poistetaan Konsti-ilmoittautuminen Kompassin kautta.

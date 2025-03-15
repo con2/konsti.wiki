@@ -1,4 +1,8 @@
-Mainosteksti:
+## Huomiotavaa
+
+- Muista pyytää tapahtumaa mainostamaan koulutusta vapaaehtoisille ja varmista, että näin on tehty
+
+## Mainosteksti
 
 Tervetuloa Konsti-koulutukseen xx.xx. klo xx!
 

@@ -16,7 +16,7 @@ Konstin käyttöön voi tutustua myös Konstin ohjesivun avulla: https://ropekon
 
 ## Mainosteksti Ropecon 2025
 
-Tervetuloa Konsti-koulutukseen ti 22.7. klo 18:00!
+Tervetuloa Konsti-koulutukseen ti 22.7. klo 18-19!
 
 Pöytäroolipeleihin, larppeihin, työpajoihin ja joihinkin turnauksiin ilmoittaudutaan Konsti-sovelluksella (https://ropekonsti.fi/). Pöytäroolipeleihin ja työpajoihin paikat arvotaan. Arvonnan jälkeen jäljelle jääneet paikat ja peruutuspaikat täytetään ilmoittautumisjärjestyksessä. Larpit ja turnaukset täyttävät paikat ainoastaan ilmoittautumisjärjestyksessä.
 

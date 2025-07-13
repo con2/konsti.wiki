@@ -1,4 +1,4 @@
-# Logos and banners
+## Logos and banners
 
 Konsti logo SVG:
 
@@ -12,7 +12,7 @@ Konsti banner SVG:
 
 <img width="417" height="125" alt="konsti_banner_svg" src="https://github.com/user-attachments/assets/f43e4f02-5e6b-476e-94e7-aa2af3f9775c" />
 
-# Colors
+## Colors
 
 Green color palette:
 - lighter: "rgb(127,199,130)",
